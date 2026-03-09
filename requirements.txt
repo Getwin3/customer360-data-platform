@@ -1,0 +1,8 @@
+pyspark
+kafka-python
+apache-flink
+pandas
+scikit-learn
+boto3
+psycopg2
+cryptography
